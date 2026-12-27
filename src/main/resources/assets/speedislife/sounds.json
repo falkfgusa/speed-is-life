@@ -1,0 +1,14 @@
+{
+  "activate": {
+    "subtitle": "subtitles.speedislife.activate",
+    "sounds": [{ "name": "minecraft:block.beacon.activate", "type": "event" }]
+  },
+  "deactivate": {
+    "subtitle": "subtitles.speedislife.deactivate",
+    "sounds": [{ "name": "minecraft:block.beacon.deactivate", "type": "event" }]
+  },
+  "overheat": {
+    "subtitle": "subtitles.speedislife.overheat",
+    "sounds": [{ "name": "minecraft:block.fire.extinguish", "type": "event" }]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "item.speedislife.sandevistan": "Sandevistan Implant",
+  "key.categories.speedislife": "Speed Is Life",
+  "key.speedislife.toggle": "Toggle Sandevistan",
+  "key.speedislife.cycle": "Change slowdown preset",
+  "hud.speedislife.heat": "Heat %s%% | slow %s%%",
+  "hud.speedislife.locked": "OVERHEAT %s%% | slow %s%%",
+  "message.speedislife.no_item": "You need a Sandevistan implant",
+  "message.speedislife.locked": "Wait until the implant cools down completely",
+  "message.speedislife.preset": "World slowdown: %s%%",
+  "message.speedislife.overheat": "Critical overheat!",
+  "subtitles.speedislife.activate": "Sandevistan activates",
+  "subtitles.speedislife.deactivate": "Sandevistan deactivates",
+  "subtitles.speedislife.overheat": "Sandevistan overheats"
+}

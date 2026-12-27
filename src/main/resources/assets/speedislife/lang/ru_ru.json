@@ -1,0 +1,15 @@
+{
+  "item.speedislife.sandevistan": "Имплант «Сандевистан»",
+  "key.categories.speedislife": "Speed Is Life",
+  "key.speedislife.toggle": "Вкл/выкл Сандевистан",
+  "key.speedislife.cycle": "Сменить пресет замедления",
+  "hud.speedislife.heat": "Нагрев %s%% | замедл. %s%%",
+  "hud.speedislife.locked": "ПЕРЕГРЕВ %s%% | замедл. %s%%",
+  "message.speedislife.no_item": "Нужен имплант «Сандевистан»",
+  "message.speedislife.locked": "Дождитесь полного остывания импланта",
+  "message.speedislife.preset": "Замедление мира: %s%%",
+  "message.speedislife.overheat": "Критический перегрев!",
+  "subtitles.speedislife.activate": "Сандевистан включается",
+  "subtitles.speedislife.deactivate": "Сандевистан выключается",
+  "subtitles.speedislife.overheat": "Сандевистан перегревается"
+}

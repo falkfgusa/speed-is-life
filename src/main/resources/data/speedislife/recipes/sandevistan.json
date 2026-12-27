@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["IRI", "DCD", "IRI"],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "R": { "item": "minecraft:redstone_block" },
+    "D": { "item": "minecraft:diamond" },
+    "C": { "item": "minecraft:clock" }
+  },
+  "result": { "item": "speedislife:sandevistan", "count": 1 }
+}

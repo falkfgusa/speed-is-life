@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.speedislife.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "speedislife.refmap.json",
+  "mixins": [
+    "LevelMixin",
+    "NaturalSpawnerMixin",
+    "ServerGamePacketListenerMixin",
+    "ServerLevelMixin",
+    "ServerPlayerMixin"
+  ],
+  "client": [
+    "BlockEntityRenderDispatcherMixin",
+    "CameraMixin",
+    "ClientLevelMixin",
+    "LevelRendererMixin",
+    "ParticleAccessor",
+    "ParticleEngineMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
